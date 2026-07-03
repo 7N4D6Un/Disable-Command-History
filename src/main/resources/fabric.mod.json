@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "disable-command-history",
+	"version": "${version}",
+	"name": "Disable Command History",
+	"description": "Disable Command History.",
+	"authors": [
+		"FleTime"
+	],
+	"contact": {
+		"sources": "https://github.com/7N4D6Un/Disable-Command-History"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/disable-command-history/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.fletime.disablecommandhistory.DisableCommandHistory"
+		]
+	},
+	"mixins": [
+		"disable-command-history.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

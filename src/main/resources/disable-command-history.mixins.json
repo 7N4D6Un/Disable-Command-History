@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "com.fletime.disablecommandhistory.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"DisableChatComponentMixin",
+		"DisableCommandHistoryLoadingMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
